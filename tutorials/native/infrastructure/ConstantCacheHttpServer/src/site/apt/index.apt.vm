@@ -32,7 +32,7 @@ Constant Cache Tutorial
 
 %{snippet|file=${project.build.directory}/site-snippets/cached/key.GET.yml|ignoreDownloadError=false}
 
-  {{{https://github.com/officefloor/OfficeFloor/tree/master/tutorials/native/infrastructure/ConstantCacheHttpServer}Tutorial Source}}
+  {{{https://github.com/officefloor/OfficeExtras/tree/master/tutorials/native/infrastructure/ConstantCacheHttpServer}Tutorial Source}}
 
 
 
@@ -96,4 +96,4 @@ Constant Cache Tutorial
 
 Next
 
-  The {{{../ActivityHttpServer/index.html}next tutorial}} covers modularising REST YAML configuration into reusable Activity units.
+  The {{{https://framework.officefloor.net/tutorials/native/native-infrastructure/ActivityHttpServer/index.html}next tutorial}} covers modularising REST YAML configuration into reusable Activity units.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & discussion
+    url: https://github.com/officefloor/OfficeFloor/discussions
+    about: Ask questions, share ideas, or get help using OfficeFloor here rather than opening an issue.
+  - name: Documentation & tutorials
+    url: https://github.com/officefloor/OfficeExtras#tutorials
+    about: The tutorials for each extra module.
