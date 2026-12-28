@@ -26,6 +26,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.net.URI;
 import java.net.URISyntaxException;
+import java.nio.charset.Charset;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.LinkedList;
@@ -191,7 +192,10 @@ public class HttpFunctionHttpRequest implements com.google.cloud.functions.HttpR
 				String parameterName = parameterParts[0].trim();
 				if ("charset".equalsIgnoreCase(parameterName)) {
 					String[] valueParts = Arrays.copyOfRange(parameterParts, 1, parameterParts.length);
-					return Optional.of(String.join("", valueParts));
+					String charset = String.join("", valueParts).trim().replace("\"", "");
+
+					// As Google since invoker 2, by the charset's own name
+					return Optional.of(Charset.forName(charset).name());
 				}
 			}
 		}

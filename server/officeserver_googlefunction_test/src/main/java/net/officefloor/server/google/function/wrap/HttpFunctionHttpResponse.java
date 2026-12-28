@@ -85,7 +85,8 @@ public class HttpFunctionHttpResponse implements com.google.cloud.functions.Http
 
 	@Override
 	public void setStatusCode(int code, String message) {
-		this.response.setStatus(new HttpStatus(code, message));
+		// As Google since invoker 2, the message is not sent
+		this.setStatusCode(code);
 	}
 
 	@Override
