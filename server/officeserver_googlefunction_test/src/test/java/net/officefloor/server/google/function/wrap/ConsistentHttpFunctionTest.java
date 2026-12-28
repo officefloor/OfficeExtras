@@ -104,9 +104,9 @@ public class ConsistentHttpFunctionTest {
 		HttpPost invokerRequest = new HttpPost(url);
 		MockHttpRequestBuilder mockRequest = MockHttpServer.mockRequest(url).method(HttpMethod.POST);
 
-		// Configure headers
+		// Configure headers (Google gives the charset in lower case)
 		String[] headers = new String[] { "duplicate", "one", "duplicate", "two", "another", "test", "Content-Type",
-				"text/html; charset=UTF-8" };
+				"text/html; charset=utf-8" };
 		for (int i = 0; i < headers.length; i += 2) {
 			String name = headers[i];
 			String value = headers[i + 1];
