@@ -22,6 +22,8 @@
 	</scm>
 	<properties>
 		<revision>4.1.0</revision>
+		<!-- As the OfficeFloor parent, given here as Dependabot can not find it there -->
+		<flatten-maven-version>1.7.3</flatten-maven-version>
 		<undertow-version>2.4.4.Final</undertow-version>
 		<postgresql-version>42.7.15</postgresql-version>
 		<google-api-version>2.9.3</google-api-version>

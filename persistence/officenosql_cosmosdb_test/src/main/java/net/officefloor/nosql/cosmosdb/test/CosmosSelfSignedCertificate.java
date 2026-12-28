@@ -97,7 +97,7 @@ public class CosmosSelfSignedCertificate extends Configs {
 	 */
 
 	@Override
-	public SslContext getSslContext() {
+	public SslContext getSslContext(boolean serverCertVerificationDisabled, boolean http2Enabled) {
 		return this.sslContext;
 	}
 
